@@ -1,0 +1,30 @@
+=========================================
+ReplyIQ Standalone Product Page Requirements
+=========================================
+
+To run this React + Vite + Three.js project, the following software must be installed on your machine:
+
+1. Node.js (Version 18.0.0 or higher is recommended)
+   - Download link: https://nodejs.org/
+   - This includes `npm` (Node Package Manager) which is required to install dependencies and run the development server.
+
+Core Project Dependencies (installed automatically via package.json):
+---------------------------------------------------------------------
+- React & React-DOM (v19.2.0)
+- Three.js (v0.183.2) - 3D rendering engine
+- @react-three/fiber (v9.5.0) - React wrapper for Three.js
+- @react-three/drei (v10.7.7) - Helpers/components for React Three Fiber
+- GSAP (v3.14.2) - Animation library
+- Lenis (v1.3.19) - Smooth scrolling library
+- Framer Motion (v12.38.0) - UI layout animations
+- Lucide React (v0.577.0) - Icon library
+- Tailwind CSS (v4.2.1) - Styles utility framework
+- Vite (v7.3.1) - Build tool and local development server
+
+Quick Run Commands:
+-------------------
+1. Install dependencies:
+   npm install
+
+2. Start the local server:
+   npm run dev
